@@ -33,7 +33,6 @@ export const MENU: MenuCategory[] = [
   {
     id: 'grills',
     name: 'المشويات',
-    icon: '🍖',
     subtitle: 'بتتقدم مع سلطة خضراء وطحينة وعيش',
     servedWith: SALAD_TAHINI_BREAD,
     items: [
@@ -80,7 +79,6 @@ export const MENU: MenuCategory[] = [
   {
     id: 'meals',
     name: 'الوجبات',
-    icon: '🍛',
     subtitle: 'وجبات فردية بالأرز والسلطة',
     items: [
       { id: 'meal-quarter-kebab', name: 'وجبة ربع كباب', price: 300, description: 'ربع كباب + أرز وسلطة' },
@@ -133,7 +131,6 @@ export const MENU: MenuCategory[] = [
   {
     id: 'trays',
     name: 'الصواني',
-    icon: '🍽️',
     subtitle: 'للعزومات واللمة — الصينية دي عايزة لمة',
     items: [
       {
@@ -167,7 +164,6 @@ export const MENU: MenuCategory[] = [
   {
     id: 'tagines',
     name: 'الطواجن',
-    icon: '🍲',
     subtitle: 'بتتقدم مع سلطة خضراء وطحينة وعيش بلدي',
     servedWith: ['سلطة خضراء', 'طحينة', 'عيش بلدي'],
     items: [
@@ -185,7 +181,6 @@ export const MENU: MenuCategory[] = [
   {
     id: 'service-mix',
     name: 'سيرفيس مشكل',
-    icon: '🥘',
     subtitle: 'تشكيلة مشويات بالأرز والمكرونة',
     items: [
       { id: 'service-mix-1', name: 'سيرفيس مشكل 1', price: 540, description: 'نص كفتة وسجق + ربع فرخة + أرز ومكرونة' },
@@ -196,7 +191,6 @@ export const MENU: MenuCategory[] = [
   {
     id: 'fried',
     name: 'المحمر والمقلي',
-    icon: '🍗',
     items: [
       { id: 'fried-mombar', name: 'ممبار مقلي', price: 500 },
       { id: 'sambousek-cheese-kg', name: 'كيلو سمبوسك جبنة', price: 450 },
@@ -207,7 +201,6 @@ export const MENU: MenuCategory[] = [
   {
     id: 'mahshi',
     name: 'المحاشي',
-    icon: '🫑',
     items: [
       { id: 'mahshi-mix-kg', name: 'كيلو محشي مشكل', price: 400 },
       { id: 'vine-leaves-kg', name: 'كيلو محشي ورق عنب', price: 400 },
@@ -217,7 +210,6 @@ export const MENU: MenuCategory[] = [
   {
     id: 'marinated',
     name: 'متبل بدون طهي',
-    icon: '🥩',
     subtitle: 'لحوم متبلة وجاهزة — من غير طهي',
     items: [
       { id: 'raw-kofta-kg', name: 'كيلو كفتة لحم', price: 450 },
@@ -237,7 +229,6 @@ export const MENU: MenuCategory[] = [
   {
     id: 'sides',
     name: 'السيرفيس',
-    icon: '🍚',
     subtitle: 'أرز ومكرونة وشعرية',
     items: [
       { id: 'service-large', name: 'سيرفيس كبير', price: 120 },
@@ -251,7 +242,6 @@ export const MENU: MenuCategory[] = [
   {
     id: 'dessert',
     name: 'الحلو',
-    icon: '🍮',
     items: [
       { id: 'om-ali', name: 'طبق أم علي', price: 200 },
       { id: 'om-ali-service', name: 'سيرفيس أم علي', price: 550 },

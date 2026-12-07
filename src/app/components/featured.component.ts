@@ -17,7 +17,7 @@ import { FoodImageComponent } from './food-image.component';
           <div class="row">
             @for (it of items(); track it.id) {
               <button class="card" [class.big]="!!it.badge" (click)="menu.open(it, cat)">
-                <app-food-image class="img" [src]="it.image" [icon]="cat.icon" [alt]="it.name" />
+                <app-food-image class="img" [src]="it.image" [alt]="it.name" />
                 @if (it.badge) { <span class="badge">{{ it.badge }}</span> }
                 <span class="bd">
                   <span class="name">{{ it.name }}</span>
@@ -42,8 +42,8 @@ import { FoodImageComponent } from './food-image.component';
       background: rgba(255,255,255,.06); border: 1px solid rgba(212,168,90,.35); display: flex; flex-direction: column;
     }
     .card.big { grid-column: 1 / -1; border: 1.5px solid var(--gold); }
-    .img { aspect-ratio: 1; --emoji: 2.4rem; }
-    .card.big .img { aspect-ratio: 16 / 9; --emoji: 4rem; }
+    .img { aspect-ratio: 1; --ph-size: 2.4rem; }
+    .card.big .img { aspect-ratio: 16 / 9; --ph-size: 4rem; }
     .badge { position: absolute; top: 10px; right: 10px; background: var(--gold); color: var(--maroon-x); font-weight: 800; font-size: .8rem; padding: 3px 10px; border-radius: 9px; }
     .bd { padding: 8px 10px 10px; display: flex; flex-direction: column; gap: 2px; }
     .card.big .bd { flex-direction: row; justify-content: space-between; align-items: center; }
@@ -58,7 +58,7 @@ import { FoodImageComponent } from './food-image.component';
       .card.big { grid-column: auto; }
       .card.big .img { aspect-ratio: 4 / 3; }
       .card.big .bd { flex-direction: column; align-items: flex-start; }
-      .img { aspect-ratio: 4 / 3; --emoji: 3rem; }
+      .img { aspect-ratio: 4 / 3; --ph-size: 3rem; }
       .name { font-size: 1.1rem; }
     }
   `,

@@ -49,6 +49,8 @@
               }
             ],
             "styles": [
+              "node_modules/@fortawesome/fontawesome-free/css/fontawesome.min.css",
+              "node_modules/@fortawesome/fontawesome-free/css/regular.min.css",
               "src/styles.scss"
             ]
           },
@@ -109,8 +111,5 @@
         }
       }
     }
-  },
-  "cli": {
-    "analytics": "fc47e434-7c61-4c5d-bcd2-7998ff77e9ab"
   }
 }

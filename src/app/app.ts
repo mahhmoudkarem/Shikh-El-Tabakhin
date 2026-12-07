@@ -31,7 +31,7 @@ import { UiService } from './services/ui.service';
 
       <section id="menu" data-spy class="menu">
         <div class="container top">
-          <h2 class="sec-title"><span class="ic">📋</span> المنيو كامل</h2>
+          <h2 class="sec-title">المنيو كامل</h2>
           <p class="sec-sub">كل الأسعار بالجنيه المصري — اضغط على أي أكلة تشوف تفاصيلها</p>
           <app-search-box />
         </div>
@@ -40,7 +40,7 @@ import { UiService } from './services/ui.service';
           @for (c of menu.visibleCategories(); track c.id) {
             <app-menu-section class="menu-section" [id]="'cat-' + c.id" [attr.data-cat]="c.id" [category]="c" />
           } @empty {
-            <p class="empty">😕 مفيش أكلة بالاسم ده… جرّب كلمة تانية</p>
+            <p class="empty">مفيش أكلة بالاسم ده… جرّب كلمة تانية</p>
           }
         </div>
       </section>

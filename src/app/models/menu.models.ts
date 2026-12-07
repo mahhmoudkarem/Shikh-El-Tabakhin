@@ -20,8 +20,6 @@ export interface MenuItem {
 export interface MenuCategory {
   id: string;
   name: string;
-  /** أيقونة كبيرة (إيموجي) تساعد اللي مش بيقرا يعرف القسم */
-  icon: string;
   subtitle?: string;
   /** صورة القسم (اختياري) */
   image?: string;

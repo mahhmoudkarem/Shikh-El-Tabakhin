@@ -12,7 +12,7 @@ import { UiService } from '../services/ui.service';
         @for (c of menu.visibleCategories(); track c.id) {
           <button #chip class="chip" [class.on]="ui.activeCategory() === c.id" [attr.data-id]="c.id"
             (click)="go(c.id)">
-            <span class="ic" aria-hidden="true">{{ c.icon }}</span>{{ c.name }}
+            {{ c.name }}
           </button>
         }
       </div>
@@ -27,7 +27,6 @@ import { UiService } from '../services/ui.service';
       flex: none; display: inline-flex; align-items: center; gap: 6px; height: 46px; padding: 0 16px;
       border-radius: 14px; background: #fff; border: 1px solid var(--line); font-weight: 800; font-size: 1rem; color: #4a3a37;
     }
-    .chip .ic { font-size: 1.25rem; }
     .chip.on { background: var(--maroon); border-color: var(--maroon); color: #fff; }
   `,
 })

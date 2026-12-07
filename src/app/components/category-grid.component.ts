@@ -10,12 +10,12 @@ import { FoodImageComponent } from './food-image.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="container">
-      <h2 class="sec-title"><span class="ic">👇</span> اختار القسم</h2>
+      <h2 class="sec-title">اختار القسم</h2>
       <p class="sec-sub">اضغط على الصورة وهتوصل للأكل على طول</p>
       <div class="grid">
         @for (c of menu.categories(); track c.id) {
           <button class="tile" (click)="ui.scrollTo('cat-' + c.id)">
-            <app-food-image class="img" [src]="c.image" [icon]="c.icon" [alt]="c.name" />
+            <app-food-image class="img" [src]="c.image" [alt]="c.name" />
             <span class="name">{{ c.name }}</span>
             <span class="count">{{ c.items.length }} صنف</span>
           </button>
@@ -32,7 +32,7 @@ import { FoodImageComponent } from './food-image.component';
       transition: transform .12s;
     }
     .tile:active { transform: scale(.97); }
-    .img { aspect-ratio: 4 / 3; --emoji: 3.4rem; }
+    .img { aspect-ratio: 4 / 3; --ph-size: 3.4rem; }
     .name { font-weight: 900; font-size: 1.15rem; color: var(--maroon-d); padding: 8px 8px 0; line-height: 1.35; }
     .count { font-size: .8rem; font-weight: 700; color: var(--muted); padding-bottom: 10px; }
     @media (min-width: 640px) { .grid { grid-template-columns: repeat(3, 1fr); gap: 16px; } }

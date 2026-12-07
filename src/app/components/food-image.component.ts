@@ -1,8 +1,8 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 
 /**
- * صورة الصنف. لحد ما الصور توصل بيظهر مكانها "خلفية صورة"
- * بأيقونة القسم الكبيرة — عشان اللي مش بيقرا يفهم نوع الأكل.
+ * صورة الصنف أو القسم. لو مفيش صورة بيظهر مكانها
+ * أيقونة صورة (Font Awesome) لحد ما الصور توصل.
  */
 @Component({
   selector: 'app-food-image',
@@ -12,7 +12,7 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
       <img [src]="src()" [alt]="alt()" loading="lazy" decoding="async" />
     } @else {
       <div class="ph" role="img" [attr.aria-label]="alt()">
-        <span class="emoji">{{ icon() }}</span>
+        <i class="fa-regular fa-image" aria-hidden="true"></i>
       </div>
     }
   `,
@@ -21,13 +21,12 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
     img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .ph {
       position: absolute; inset: 0; display: grid; place-items: center;
-      background: radial-gradient(circle at 30% 20%, #f6ead8 0%, #ead9bf 60%, #e0c9a6 100%);
+      background: var(--cream-2);
     }
-    .emoji { font-size: var(--emoji, 2.6rem); line-height: 1; filter: drop-shadow(0 4px 6px rgba(90, 7, 22, .18)); }
+    i { font-size: var(--ph-size, 2.2rem); color: #c4ab86; }
   `,
 })
 export class FoodImageComponent {
   readonly src = input<string | undefined>();
-  readonly icon = input('🍽️');
   readonly alt = input('');
 }

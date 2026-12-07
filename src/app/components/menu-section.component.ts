@@ -8,7 +8,7 @@ import { FoodCardComponent } from './food-card.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <header class="head">
-      <h2 class="sec-title"><span class="ic" aria-hidden="true">{{ category().icon }}</span>{{ category().name }}</h2>
+      <h2 class="sec-title">{{ category().name }}</h2>
       @if (category().subtitle) { <p class="sec-sub">{{ category().subtitle }}</p> }
     </header>
     <div class="list">

@@ -4,10 +4,6 @@ import { SpeechService } from '../services/speech.service';
 import { FoodImageComponent } from './food-image.component';
 import { IconComponent } from './icon.component';
 
-const SIDE_ICONS: [string, string][] = [
-  ['سلطة', '🥗'], ['طحينة', '🥣'], ['عيش', '🫓'], ['أرز', '🍚'], ['مكرونة', '🍝'],
-];
-
 /** تفاصيل الصنف — بتطلع من تحت على الموبايل، وفي النص على الكمبيوتر */
 @Component({
   selector: 'app-food-details',
@@ -19,10 +15,10 @@ const SIDE_ICONS: [string, string][] = [
       <div class="backdrop" (click)="menu.close()"></div>
       <section class="sheet" role="dialog" aria-modal="true" [attr.aria-label]="s.item.name">
         <div class="media">
-          <app-food-image class="img" [src]="s.item.image" [icon]="s.category.icon" [alt]="s.item.name" />
+          <app-food-image class="img" [src]="s.item.image" [alt]="s.item.name" />
           <span class="handle"></span>
           <button class="x" (click)="menu.close()" aria-label="قفل"><app-icon name="x" [size]="22" [stroke]="2.6" /></button>
-          <span class="cat">{{ s.category.icon }} {{ s.category.name }}</span>
+          <span class="cat">{{ s.category.name }}</span>
         </div>
         <div class="body">
           <h2>{{ s.item.name }}</h2>
@@ -38,7 +34,7 @@ const SIDE_ICONS: [string, string][] = [
           @if (sides().length) {
             <h3>بتتقدم مع</h3>
             <div class="sides">
-              @for (x of sides(); track x.name) { <span class="side"><i>{{ x.icon }}</i>{{ x.name }}</span> }
+              @for (x of sides(); track x) { <span class="side">{{ x }}</span> }
             </div>
           }
           <div class="actions">
@@ -61,7 +57,7 @@ const SIDE_ICONS: [string, string][] = [
       padding-bottom: env(safe-area-inset-bottom);
     }
     .media { position: relative; }
-    .img { aspect-ratio: 4 / 3; max-height: 46dvh; width: 100%; --emoji: 5.5rem; }
+    .img { aspect-ratio: 4 / 3; max-height: 46dvh; width: 100%; --ph-size: 3.4rem; }
     .handle { position: absolute; top: 10px; left: 50%; translate: -50% 0; width: 46px; height: 5px; border-radius: 3px; background: rgba(255,255,255,.9); }
     .x { position: absolute; top: 14px; left: 14px; width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,.95); display: grid; place-items: center; box-shadow: 0 4px 12px rgba(0,0,0,.15); }
     .cat { position: absolute; top: 16px; right: 16px; background: rgba(38,2,10,.82); color: #fff; font-weight: 700; font-size: .85rem; padding: 4px 12px; border-radius: 10px; }
@@ -72,7 +68,6 @@ const SIDE_ICONS: [string, string][] = [
     .desc { font-size: 1.05rem; line-height: 1.8; color: #5b4b47; font-weight: 600; }
     .sides { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
     .side { display: inline-flex; align-items: center; gap: 6px; background: var(--cream); border: 1px solid var(--line); border-radius: 12px; padding: 6px 12px; font-weight: 700; }
-    .side i { font-style: normal; font-size: 1.2rem; }
     .actions { display: flex; flex-direction: column; gap: 10px; margin-top: 22px; }
     @media (min-width: 768px) {
       .sheet { left: 50%; top: 50%; bottom: auto; right: auto; translate: -50% -50%; width: min(560px, 92vw); border-radius: 24px; animation: fade .2s ease; }
@@ -91,10 +86,7 @@ export class FoodDetailsComponent {
   protected readonly sides = computed(() => {
     const s = this.menu.selected();
     if (!s) return [];
-    return this.menu.servedWith(s.item, s.category).map((name) => ({
-      name,
-      icon: SIDE_ICONS.find(([k]) => name.includes(k))?.[1] ?? '✔️',
-    }));
+    return this.menu.servedWith(s.item, s.category);
   });
 
   constructor() {

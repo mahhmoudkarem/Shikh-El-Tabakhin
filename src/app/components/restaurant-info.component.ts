@@ -8,7 +8,7 @@ import { IconComponent } from './icon.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="container">
-      <h2 class="sec-title"><span class="ic">📍</span> زورونا أو كلمونا</h2>
+      <h2 class="sec-title">زورونا أو كلمونا</h2>
       <div class="grid">
         <div class="box">
           <div class="row"><app-icon name="pin" /><div><b>العنوان</b><p>{{ r.address }}</p></div></div>
