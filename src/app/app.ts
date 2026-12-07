@@ -8,6 +8,7 @@ import { HeaderComponent } from './components/header.component';
 import { HeroComponent } from './components/hero.component';
 import { MenuSectionComponent } from './components/menu-section.component';
 import { MobileNavComponent } from './components/mobile-nav.component';
+import { OwnersComponent } from './components/owners.component';
 import { RestaurantInfoComponent } from './components/restaurant-info.component';
 import { SearchBoxComponent } from './components/search-box.component';
 import { MenuService } from './services/menu.service';
@@ -18,7 +19,7 @@ import { UiService } from './services/ui.service';
   imports: [
     HeaderComponent, HeroComponent, CategoryGridComponent, FeaturedComponent, CategoryNavComponent,
     SearchBoxComponent, MenuSectionComponent, RestaurantInfoComponent, FooterComponent,
-    MobileNavComponent, FoodDetailsComponent,
+    MobileNavComponent, FoodDetailsComponent, OwnersComponent,
   ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: { '(window:scroll)': 'onScroll()' },
@@ -28,6 +29,7 @@ import { UiService } from './services/ui.service';
       <app-hero id="home" data-spy />
       <app-category-grid id="categories" data-spy />
       <app-featured id="offers" data-spy />
+      <app-owners />
 
       <section id="menu" data-spy class="menu">
         <div class="container top">

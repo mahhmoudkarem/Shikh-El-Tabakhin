@@ -18,6 +18,15 @@ $la: 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+2000-206F, U+2212, U+2215
   }
 }
 
+@each $w in 400, 700 {
+  @font-face {
+    font-family: 'Aref Ruqaa';
+    font-weight: $w;
+    font-display: swap;
+    src: url('/fonts/aref-ruqaa-arabic-#{$w}-normal.woff2') format('woff2');
+  }
+}
+
 /* ===================== Brand tokens (from the proposal) ===================== */
 :root {
   --maroon: #5a0716;

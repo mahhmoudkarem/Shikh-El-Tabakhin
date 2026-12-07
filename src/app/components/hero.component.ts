@@ -19,7 +19,7 @@ import { IconComponent } from './icon.component';
         <h1>
           @for (line of headline; track $index) { <span class="ln">{{ line }}</span> }
         </h1>
-        <p class="sub">لحوم من مزارعنا.. وتحت إشراف طبي متخصص</p>
+        <p class="sub">{{ r.tagline }}</p>
         <div class="btns">
           <button class="btn btn-gold" (click)="ui.scrollTo('categories')">
             <app-icon name="menu" /> شوف المنيو
