@@ -102,13 +102,6 @@ img { max-width: 100%; }
   &.ask { font-size: 0.95rem; color: var(--muted); }
 }
 
-/* زرار السماعة */
-.speak {
-  width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; flex: none;
-  background: var(--cream); color: var(--maroon); border: 1.5px solid var(--line);
-  &.on { background: var(--maroon); color: #fff; border-color: var(--maroon); }
-}
-
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 @media (prefers-reduced-motion: reduce) {

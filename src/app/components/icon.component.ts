@@ -11,8 +11,6 @@ const PATHS: Record<string, string> = {
   search: 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-3.5-3.5',
   x: 'M6 6l12 12M18 6L6 18',
   back: 'M5 12h14M13 6l6 6-6 6',
-  sound: 'M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12',
-  stop: 'M7 7h10v10H7z',
   map: 'M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14',
   text: 'M4 19L9 5l5 14M5.8 14.5h6.4M17 9v6M14 12h6',
   chevron: 'M15 6l-6 6 6 6',

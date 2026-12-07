@@ -28,7 +28,6 @@ npm run build      # الناتج في dist/sheikh-menu/browser
 ## سهولة الاستخدام (لكل الفئات)
 - شبكة أقسام كبيرة في أول الصفحة.
 - السعر كبير وبكلمة "جنيه" كاملة.
-- زرار السماعة بيقرا اسم الأكلة والسعر بصوت عربي (بيظهر بس لو الموبايل فيه صوت عربي).
 - زرار "تكبير" للخط في الهيدر (بيتحفظ على الموبايل).
 - أزرار كبيرة سهلة اللمس، وزرار اتصال مباشر.
 
@@ -37,7 +36,7 @@ npm run build      # الناتج في dist/sheikh-menu/browser
 src/app/
   data/menu.data.ts          ← الأسعار وبيانات المطعم
   models/menu.models.ts
-  services/ menu · speech · ui
+  services/ menu · ui
   components/ header · hero · category-grid · featured · category-nav ·
               search-box · menu-section · food-card · food-image ·
               food-details · restaurant-info · footer · mobile-nav · icon

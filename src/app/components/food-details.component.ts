@@ -1,6 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, effect, inject } from '@angular/core';
 import { MenuService } from '../services/menu.service';
-import { SpeechService } from '../services/speech.service';
 import { FoodImageComponent } from './food-image.component';
 import { IconComponent } from './icon.component';
 
@@ -38,11 +37,6 @@ import { IconComponent } from './icon.component';
             </div>
           }
           <div class="actions">
-            @if (speech.supported()) {
-              <button class="btn btn-outline" (click)="speech.speak(s.item.id, speech.priceText(s.item.name, s.item.price))">
-                <app-icon [name]="speech.speakingId() === s.item.id ? 'stop' : 'sound'" /> اسمع الاسم والسعر
-              </button>
-            }
             <button class="btn btn-maroon" (click)="menu.close()"><app-icon name="back" /> رجوع للمنيو</button>
           </div>
         </div>
@@ -81,7 +75,6 @@ import { IconComponent } from './icon.component';
 })
 export class FoodDetailsComponent {
   protected readonly menu = inject(MenuService);
-  protected readonly speech = inject(SpeechService);
 
   protected readonly sides = computed(() => {
     const s = this.menu.selected();
